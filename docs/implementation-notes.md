@@ -104,3 +104,4 @@ Rewrote the 1.0 Xcode project as a stupid-app SwiftPM project, keeping the bundl
 ## 2026-11-02 - 1.1.0 (43) attached to the App Store version
 
 - Uploaded build 43 (response body first, formatting by content type with the Raw toggle, and the copy-menu selection fix) to internal TestFlight and attached it to App Store version 1.1.0, so the build matches the new screenshots. The upload took three attempts on an unreliable connection; failed attempts leave unfinished upload records in App Store Connect but no builds.
+- Add for Review was first rejected for two missing items, both fixed through the API: the age rating's new social media question (answered No), and the App Review contact details. The App Review notes were rewritten for the new name and the current way to enable the extension.
