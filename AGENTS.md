@@ -27,6 +27,7 @@
 - Fail loudly: surface errors in the popup or app rather than silently falling back.
 - SwiftUI follows the stupid-ios-design rules: native long-press copy, `.alert` confirmations for destructive actions, system fonts only.
 - After changing app or extension code, run `bun run build` in `web/` and reinstall on a simulator (`stupid-app run --simulator`).
+- In a cloud session or on any Linux machine without a Mac, set up the toolchain, SDKs and simulator first by following [stupid-app's "Claude Code cloud sessions and CI" instructions](https://github.com/stephancill/stupid-app-cli#claude-code-cloud-sessions-and-ci), then check changes on the simulator with `stupidsim` (`stupidsim ui-tree booted`, `tap --verify`, `screenshot`).
 
 ## Commands
 
